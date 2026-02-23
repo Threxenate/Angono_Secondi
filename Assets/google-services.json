@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "880444981358",
+    "firebase_url": "https://angonolens-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "angonolens",
+    "storage_bucket": "angonolens.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880444981358:android:f07da3f5c367bcc92de67f",
+        "android_client_info": {
+          "package_name": "com.NationalMuseum.AngonoLens"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "880444981358-ou6n67t50nl5juubj0k96ove1omv290v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.NationalMuseum.AngonoLens",
+            "certificate_hash": "0ca430a244092b787bb7e6a6abf900569f55acd2"
+          }
+        },
+        {
+          "client_id": "880444981358-l7j745glt1tluq31uo239lq95aslt30s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCdhTxYOBnSC8AG-KMjuwVxLAs0hThTG0g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "880444981358-l7j745glt1tluq31uo239lq95aslt30s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

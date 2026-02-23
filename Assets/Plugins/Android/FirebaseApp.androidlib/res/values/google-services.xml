@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="firebase_database_url" translatable="false">https://angonolens-default-rtdb.asia-southeast1.firebasedatabase.app</string>
+  <string name="gcm_defaultSenderId" translatable="false">880444981358</string>
+  <string name="google_storage_bucket" translatable="false">angonolens.firebasestorage.app</string>
+  <string name="project_id" translatable="false">angonolens</string>
+  <string name="google_api_key" translatable="false">AIzaSyCdhTxYOBnSC8AG-KMjuwVxLAs0hThTG0g</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCdhTxYOBnSC8AG-KMjuwVxLAs0hThTG0g</string>
+  <string name="google_app_id" translatable="false">1:880444981358:android:f07da3f5c367bcc92de67f</string>
+  <string name="default_android_client_id" translatable="false">880444981358-ou6n67t50nl5juubj0k96ove1omv290v.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">880444981358-l7j745glt1tluq31uo239lq95aslt30s.apps.googleusercontent.com</string>
+</resources>
